@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://altorfershofladen.github.io/Hofladen/sitemap.xsl"?>
+<?xml-stylesheet type="text/xsl" href="https://www.altorfershofladen.ch/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
-<loc>https://altorfershofladen.github.io/Hofladen/</loc>
+<loc>https://www.altorfershofladen.ch/</loc>
 </url>
 <url>
-<loc>https://altorfershofladen.github.io/Hofladen/geschichte/</loc>
+<loc>https://www.altorfershofladen.ch/geschichte/</loc>
 <lastmod>2026-12-28T12:13:10+01:00</lastmod>
 </url>
 <url>
-<loc>https://altorfershofladen.github.io/Hofladen/kontakt/</loc>
+<loc>https://www.altorfershofladen.ch/kontakt/</loc>
 <lastmod>2026-12-28T12:13:19+01:00</lastmod>
 </url>
 <url>
-<loc>https://altorfershofladen.github.io/Hofladen/team/</loc>
+<loc>https://www.altorfershofladen.ch/team/</loc>
 <lastmod>2026-12-28T12:13:14+01:00</lastmod>
 </url>
 <url>
-<loc>https://altorfershofladen.github.io/Hofladen/wer-wir-sind/</loc>
+<loc>https://www.altorfershofladen.ch/wer-wir-sind/</loc>
 <lastmod>2026-12-28T12:13:02+01:00</lastmod>
 </url>
 </urlset>
