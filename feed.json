@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "altorfershofladen.ch",
+    "description": "",
+    "home_page_url": "https://altorfershofladen.github.io/Hofladen",
+    "feed_url": "https://altorfershofladen.github.io/Hofladen/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Roman Altorfer"
+    },
+    "items": [
+    ]
+}

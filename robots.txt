@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://altorfershofladen.github.io/Hofladen/sitemap.xml
